@@ -23,7 +23,9 @@ jobs:
       - name: Build APK
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug
+          ./gradlew assembleGithubPreviewDebug
+          echo "=== APK files ==="
+          find app/build -name "*.apk" -type f
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
