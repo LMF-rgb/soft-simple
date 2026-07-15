@@ -147,7 +147,10 @@ private fun InputUrlPageImpl(
         )
         OutlinedTextField(
             value = url,
-            onValueChange = { url = it },
+            onValueChange = {
+                val urls = findURLsFromString(it, firstMatchOnly = true)
+                url = if (urls.isNotEmpty()) urls.first() else it
+            },
             modifier = Modifier.fillMaxWidth().padding(top = 8.dp).padding(horizontal = 32.dp),
             label = { Text(stringResource(R.string.video_url)) },
             maxLines = 3,
