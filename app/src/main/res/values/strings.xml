@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name" translatable="false">软简</string>
 <string name="sponsor_title">赞赏支持</string>
-<string name="sponsor_desc">如果这个应用对你有帮助，欢迎赞赏支持开发</string>
+<string name="sponsor_desc_simple">如果这个应用对你有帮助，欢迎赞赏支持开发</string>
 <string name="disclaimer">免责声明：本工具仅供个人学习使用。下载视频请遵守各平台服务条款和版权法规。使用者需自行承担法律责任。</string>
 <string name="wechat_sponsor">微信赞赏码</string>
     <string name="video_directory">Video folder</string>

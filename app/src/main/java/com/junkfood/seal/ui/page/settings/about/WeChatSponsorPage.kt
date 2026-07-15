@@ -37,7 +37,7 @@ fun WeChatSponsorPage(onNavigateBack: () -> Unit) {
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Text(
-                text = stringResource(R.string.sponsor_desc),
+                text = stringResource(R.string.sponsor_desc_simple),
                 style = MaterialTheme.typography.titleMedium,
                 textAlign = TextAlign.Center,
                 modifier = Modifier.padding(bottom = 24.dp)
