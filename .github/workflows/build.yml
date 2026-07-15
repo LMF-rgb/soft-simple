@@ -23,7 +23,7 @@ jobs:
       - name: Build APK
         run: |
           chmod +x gradlew
-          ./gradlew assembleGithubPreviewDebug
+          ./gradlew assembleGithubPreviewDebug -PnoSplits
           echo "=== APK files ==="
           find app/build -name "*.apk" -type f
 
